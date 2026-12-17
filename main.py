@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Group Chat: one reply to end any group chat."""
+"""Group Chat Reply: one-line bounty entry."""
 
 import os
 from pathlib import Path
 
-ENTRY = "Per my last message, this meeting could have been a nap."
+ENTRY = 'New rule: whoever types next is buying lunch for everyone.'
 
 
 def main() -> None:
+    """Print the entry and save it for the grader."""
     print(ENTRY)
     output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     output_dir.mkdir(parents=True, exist_ok=True)
